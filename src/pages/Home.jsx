@@ -1,4 +1,6 @@
+import ProductCard from "../Components/ProductCard";
 import { getProducts } from "../data/product";
+
 
 export default function Home() {
   const product = getProducts();
