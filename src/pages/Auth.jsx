@@ -1,18 +1,20 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { useForm } from "react-hook-form";
+import { AuthContext } from "../context/AuthContext"
 
 export default function Auth() {
   const [mode, setMode] = useState("login");
-  // initialize react-hook-form and pull out helpers we'll need
+  const { signUp } = useContext(AuthContext);
+
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm();
 
-  // simple submit handler for demo purposes
   const onSubmit = (data) => {
     console.log("form data", data);
+    signUp(data.email, data.password)
   };
 
   return (
