@@ -1,16 +1,61 @@
-# React + Vite
+![Shopping App banner](docs/assets/banner.svg)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Shopping App screenshot](docs/assets/screenshot.png)
 
-Currently, two official plugins are available:
+# Shopping App (ShopHub)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A React e-commerce storefront with an editorial design, live search, category filters, sorting, quick view, a working cart and demo authentication — built as a frontend learning project with honest labelling of what is and is not real.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Editorial storefront design (cream/ink/burnt-orange/deep-green, self-hosted Fraunces + Inter fonts)
+- Hero with product collage, category pills, live search and price/name sorting
+- Product cards with hover states and a quick-view modal
+- Working cart with quantity controls in a slide-in drawer, persisted to local storage
+- Toast feedback for cart actions
+- Login and sign-up with React Hook Form validation and Context-based auth state, persisted locally
+- Checkout page with order summary, honestly labelled as a demo: "Total due today: $0.00" with the payment button disabled — no real payments are taken
+- Custom 404 page and footer
+- Product photos served locally from `public/products/`
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- React Router
+- React Hook Form
+- React Context API
+- CSS
+
+## Getting started
+
+```bash
+git clone https://github.com/Vexora-Tech/Shopping-app.git
+cd Shopping-app
+npm install
+npm run dev
+```
+
+## Available scripts
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Build for production
+npm run preview  # Preview the production build
+npm run lint     # Run ESLint
+```
+
+## Project status
+
+This is a demo storefront: the catalogue is 8 static products, authentication is stored in browser local storage (do not use a real password), and checkout does not process payments.
+
+## Future improvements
+
+- Backend product and user APIs
+- Real checkout and payment integration
+- Product detail pages and reviews
+- Tests and a live demo
+
+## Author
+
+Built by [Vansh Kumar](https://github.com/Vexora-Tech).
